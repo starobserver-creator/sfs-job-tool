@@ -130,9 +130,3 @@ They did not test the live SFS site or actual extension storage.
 
 Saved website pages and extracted sample data are not included in this repository.
 They can contain personal information or security tokens.
-
-## Writing standard
-
-This guide uses ASD-STE100 principles: short sentences, direct instructions, and consistent terms.
-Product names, interface labels, and code identifiers are technical terms.
-This guide has not had a complete ASD-STE100 dictionary or compliance review.
